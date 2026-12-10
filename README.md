@@ -5,6 +5,7 @@ I made this because I needed a formal way of sending my info to others instead o
 This project was made for the nonprofit Hack Club.
 #schemtic
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/eb57c54c-fa1e-443b-8b0a-feb29a367564" />
+<img src="blob:chrome-untrusted://media-app/47cfd626-4f8d-455c-80c0-182d0ab2a8f7" alt="Screenshot 2026-12-10 8.43.59 AM.png"/><img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/4301531a-b4b0-49c1-8cad-a7a485fc4fb6" />
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/104cb51f-7b0a-4e92-8e04-8d81062fd7b2" />
 |ID Name	Designator|	Footprint|	Quantity|	Manufacturer Part|	Manufacturer Supplier|	Supplier Part | Price |
 |-------------------|----------|----------|------------------|-----------------------|----------------|-------| 
